@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina dal 1985. Panificio / Forno a Torino. Scopri i nostri servizi, orari e contatti." />
-  <meta property="og:title" content="Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina dal 1985" />
-  <meta property="og:description" content="Il Forno di San Bernardino sforna ogni giorno pane artigianale con farine selezionate e lievitazione naturale lenta. Dal pane di semola alla focaccia, dai grissini torinesi alle michette, ogni prodotto è il frutto di una lavorazione artigianale tradizionale. Un punto di riferimento per il quartiere da oltre 35 anni." />
+  <meta name="description" content="Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina — tradizione torinese dal 1985. Panificio / Forno a Torino. Scopri i nostri servizi, orari e contatti." />
+  <meta property="og:title" content="Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina — tradizione torinese dal 1985" />
+  <meta property="og:description" content="Il Forno di San Bernardino è una panetteria artigianale nel quartiere di Torino, attiva dal 1985. Ogni mattina all&#x27;alba, il fornaio prepara impasti con farine selezionate e lievitazione lenta per ottenere un pane che si conserva a lungo e ha il sapore di una volta. I grissini stirati a mano sono la nostra specialità storica." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="it_IT" />
   <meta property="og:site_name" content="Il Forno di San Bernardino" />
-  <title>Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina dal 1985</title>
+  <title>Il Forno di San Bernardino — Pane artigianale sfornato ogni mattina — tradizione torinese dal 1985</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -275,12 +275,10 @@ ul {
   justify-content: center;
   text-align: center;
   padding: calc(var(--navbar-height) + 40px) 20px 60px;
-  background: linear-gradient(
-    135deg,
-    var(--color-primary) 0%,
-    var(--color-primary-dark) 60%,
-    #0a0a14 100%
-  );
+  background-color: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   overflow: hidden;
 }
 
@@ -288,9 +286,12 @@ ul {
   content: '';
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 80% 60% at 20% 50%, rgba(255,255,255,0.05) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 80% at 80% 30%, rgba(255,255,255,0.04) 0%, transparent 50%);
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.55) 0%,
+    rgba(0,0,0,0.45) 60%,
+    rgba(0,0,0,0.65) 100%
+  );
   pointer-events: none;
 }
 
@@ -601,6 +602,54 @@ ul {
 }
 
 /* ============================================================
+   EXTRA SECTION (categoria-specifica)
+   ============================================================ */
+.extra-section {
+  background: var(--bg-white);
+}
+
+.extra-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.extra-card {
+  background: var(--bg-section-alt);
+  border-radius: var(--radius-md);
+  padding: 28px 22px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.extra-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.extra-card__icon {
+  font-size: 2.2rem;
+  line-height: 1;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.extra-card__name {
+  font-size: 0.97rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.extra-card__detail {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* ============================================================
    FOOTER
    ============================================================ */
 .footer {
@@ -666,7 +715,8 @@ ul {
    RESPONSIVE — TABLET (max 992px)
    ============================================================ */
 @media (max-width: 992px) {
-  .services__grid {
+  .services__grid,
+  .extra-section__grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -747,7 +797,8 @@ ul {
   }
 
   /* Services mobile */
-  .services__grid {
+  .services__grid,
+  .extra-section__grid {
     grid-template-columns: 1fr;
     gap: 16px;
   }
@@ -820,11 +871,11 @@ ul {
   </nav>
 
   <!-- HERO -->
-  <section class="hero" id="hero">
+  <section class="hero" id="hero" style="background-image: url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=1600&q=80&auto=format&fit=crop')">
     <div class="hero__content">
       <span class="hero__category">Panificio / Forno</span>
       <h1 class="hero__title">Il Forno di San Bernardino</h1>
-      <p class="hero__tagline">Pane artigianale sfornato ogni mattina dal 1985</p>
+      <p class="hero__tagline">Pane artigianale sfornato ogni mattina — tradizione torinese dal 1985</p>
       <a href="tel:+39 011 19665111" class="btn btn--primary">&#128222; Chiamaci ora</a>
     </div>
     <div class="hero__overlay"></div>
@@ -839,7 +890,7 @@ ul {
       </div>
       <div class="about__content">
         <div class="about__badge">Panificio / Forno</div>
-        <p class="about__text">Il Forno di San Bernardino sforna ogni giorno pane artigianale con farine selezionate e lievitazione naturale lenta. Dal pane di semola alla focaccia, dai grissini torinesi alle michette, ogni prodotto è il frutto di una lavorazione artigianale tradizionale. Un punto di riferimento per il quartiere da oltre 35 anni.</p>
+        <p class="about__text">Il Forno di San Bernardino è una panetteria artigianale nel quartiere di Torino, attiva dal 1985. Ogni mattina all&#x27;alba, il fornaio prepara impasti con farine selezionate e lievitazione lenta per ottenere un pane che si conserva a lungo e ha il sapore di una volta. I grissini stirati a mano sono la nostra specialità storica.</p>
       </div>
     </div>
   </section>
@@ -855,22 +906,54 @@ ul {
                 <div class="service-card">
           <span class="service-card__icon">🍞</span>
           <h3 class="service-card__name">Pane Artigianale</h3>
-          <p class="service-card__desc">Pane di semola, integrale, ai cereali e a lievitazione naturale sfornato ogni mattina</p>
+          <p class="service-card__desc">Pane di semola, integrale, ai cereali, con noci e a lievitazione naturale sfornato ogni mattina</p>
         </div>
         <div class="service-card">
           <span class="service-card__icon">🥖</span>
-          <h3 class="service-card__name">Grissini Torinesi</h3>
-          <p class="service-card__desc">I classici grissini stirati a mano, specialità della tradizione piemontese</p>
+          <h3 class="service-card__name">Grissini Stirati a Mano</h3>
+          <p class="service-card__desc">I classici grissini torinesi preparati a mano come da tradizione — croccanti e leggeri</p>
         </div>
         <div class="service-card">
           <span class="service-card__icon">🫓</span>
-          <h3 class="service-card__name">Focacce e Pizze</h3>
-          <p class="service-card__desc">Focacce condite e pizze al teglio preparate con impasti freschi ogni giorno</p>
+          <h3 class="service-card__name">Focacce e Schiacciate</h3>
+          <p class="service-card__desc">Focacce condite con olio, sale, rosmarino, cipolle e altre varianti stagionali</p>
         </div>
         <div class="service-card">
           <span class="service-card__icon">🥐</span>
           <h3 class="service-card__name">Dolci da Forno</h3>
-          <p class="service-card__desc">Cornetti, croissant, torte della nonna e biscotti artigianali per la colazione</p>
+          <p class="service-card__desc">Cornetti freschi, croissant al burro, ciambelle e biscotti di pasta frolla artigianali</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- EXTRA SECTION -->
+  <section class="extra-section section fade-in">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">I Nostri Prodotti del Giorno</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="extra-section__grid">
+        <div class="extra-card">
+          <span class="extra-card__icon">🍞</span>
+          <h3 class="extra-card__name">Pane di Semola</h3>
+          <p class="extra-card__detail">Crosta dorata e mollica soffice — sfornato alle 7:00 e alle 15:30</p>
+        </div>
+        <div class="extra-card">
+          <span class="extra-card__icon">🥖</span>
+          <h3 class="extra-card__name">Grissini Torinesi</h3>
+          <p class="extra-card__detail">Stirati a mano, sottili e croccanti — disponibili tutto il giorno</p>
+        </div>
+        <div class="extra-card">
+          <span class="extra-card__icon">🫓</span>
+          <h3 class="extra-card__name">Focaccia al Rosmarino</h3>
+          <p class="extra-card__detail">Preparata ogni mattina con olio d&#x27;oliva e sale grosso marino</p>
+        </div>
+        <div class="extra-card">
+          <span class="extra-card__icon">🥐</span>
+          <h3 class="extra-card__name">Cornetti Freschi</h3>
+          <p class="extra-card__detail">Al burro o vuoti, sfornati ogni mattina — esauriti entro le 10:00!</p>
         </div>
       </div>
     </div>
@@ -946,7 +1029,7 @@ ul {
             <span class="contact__icon">&#128140;</span>
             <div class="contact__detail">
               <span class="contact__label">Email</span>
-              <a href="mailto:info@fornosanbernardino.it" class="contact__value contact__value--link">info@fornosanbernardino.it</a>
+              <a href="mailto:fornosanbernardino@libero.it" class="contact__value contact__value--link">fornosanbernardino@libero.it</a>
             </div>
           </div>
           <div class="contact__item">
@@ -958,7 +1041,7 @@ ul {
           </div>
           <div class="contact__cta">
             <a href="tel:+39 011 19665111" class="btn btn--primary">&#128222; Chiamaci ora</a>
-            <a href="mailto:info@fornosanbernardino.it" class="btn btn--secondary">&#9993; Scrivici</a>
+            <a href="mailto:fornosanbernardino@libero.it" class="btn btn--secondary">&#9993; Scrivici</a>
           </div>
         </div>
         <div class="contacts__map">
